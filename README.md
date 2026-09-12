@@ -13,3 +13,5 @@ git clone --recurse-submodules git@github.com:minghaoguo20/minghaoguo20.github.i
 ```bash
 git submodule update --init --recursive
 ```
+
+GitHub Pages 用 `.github/workflows/pages.yml` 发布，checkout 时不拉 Overleaf 子模块。仓库 Settings → Pages → Source 需选 **GitHub Actions**。
