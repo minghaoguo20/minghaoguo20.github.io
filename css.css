@@ -364,17 +364,67 @@ tr.heading {
     border-bottom: 2px solid black;
 }
 
-.social-icons a {
-    color: #222;
-    font-size: 28px;
-    margin-right: 12px;
-    text-decoration: none;
+.profile-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem 2rem;
+    max-width: 850px;
+    padding-block: 0.25rem 0.5rem;
+}
+
+.profile-intro {
+    flex: 1 1 17rem;
+    min-width: 0;
+}
+
+#layout-content .profile-intro h1 {
+    margin: 0 0 0.85em;
+    padding: 0;
+    line-height: 1.2;
     border-bottom: none;
 }
 
-.social-icons a:hover {
-    color: #527bbd;
+.profile-role {
+    margin-bottom: 0.25rem;
+}
+
+.profile-focus {
+    color: #444;
+    margin-bottom: 2.25rem;
+}
+
+.profile-email {
+    overflow-wrap: anywhere;
+}
+
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    margin-bottom: 0;
+}
+
+.profile-links a {
+    color: #222;
+    font-size: 28px;
     border-bottom: none;
+}
+
+.profile-links a:hover {
+    color: #527bbd;
+}
+
+.profile-photo {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 38rem) {
+    .profile-focus {
+        margin-bottom: 1.25rem;
+    }
 }
 
 img {
